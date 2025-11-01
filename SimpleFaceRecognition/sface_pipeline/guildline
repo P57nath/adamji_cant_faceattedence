@@ -1,0 +1,6 @@
+cd ~/SimpleFaceRecognition/sface_pipeline
+python3 register_sface.py --name "Rafsan Khan" --id 200952 --class "CSE-11" --roll 22 --count 20 --show 1
+
+
+python3 register_sface.py --name "Rafsan Khan" --id 200952 --class "CSE-11" --roll 22 --count 20 --show 1
+

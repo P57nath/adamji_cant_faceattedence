@@ -1,0 +1,18 @@
+run from terminal 
+
+1. cd SimpleFaceRecognition
+2. python capture_faces.py
+3. click on anywhere just to once minimize the gui then again tap on only gui from upper headline bar
+4. python train_lbph.py
+5. python recognize_gui_mysql.py
+
+
+from thonny
+
+1. Open 3 file
+2. run capture_faces.py
+3. click on anywhere just to once minimize the gui then again tap on only gui from upper headline bar
+3. press on stop 
+4. then run train_lbph.py
+5. press on stop 
+6. python recognize_gui_mysql.py
